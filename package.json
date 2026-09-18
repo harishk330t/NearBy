@@ -1,0 +1,20 @@
+{
+  "name": "nearby-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client\" \"npm run provider\" \"npm run admin\"",
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "seed": "npm --prefix server run seed",
+    "client": "npm --prefix client run dev -- --host",
+    "provider": "npm --prefix provider-portal run dev -- --host",
+    "admin": "npm --prefix admin-portal run dev -- --host",
+    "build:client": "npm --prefix client run build",
+    "build:provider": "npm --prefix provider-portal run build",
+    "build:admin": "npm --prefix admin-portal run build"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
