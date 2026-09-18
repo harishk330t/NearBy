@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nearby — Local Service Booking Platform (Bengaluru) 🚀
 
 A modern, full-stack on-demand home and local services discovery platform crafted specifically for Bengaluru, Karnataka.
@@ -95,3 +96,6 @@ npm run seed
    - `services`: Detailed rate card per provider
    - `bookings`: Active and completed reservations
    - `reviews`: Star ratings and verified comments
+=======
+# NearBy
+>>>>>>> 0ef46cc9721c6ddce1ef143c5b07168015bd1cbb
