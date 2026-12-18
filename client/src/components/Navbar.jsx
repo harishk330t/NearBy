@@ -57,13 +57,15 @@ const Navbar = () => {
 
           {/* Desktop Nav Links */}
           <div className="hidden md:flex items-center gap-6">
-            <Link 
-              to="/search" 
-              className="flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-blue-600 transition"
-            >
-              <Search className="w-4 h-4 text-slate-400" />
-              Explore Services & Map
-            </Link>
+            {isAuthenticated && (
+              <Link 
+                to="/search" 
+                className="flex items-center gap-1.5 text-sm font-medium text-slate-600 hover:text-blue-600 transition"
+              >
+                <Search className="w-4 h-4 text-slate-400" />
+                Explore Services & Map
+              </Link>
+            )}
 
             {/* If user is logged in as regular customer */}
             {isAuthenticated && !isProvider && !isAdmin && (
@@ -198,14 +200,16 @@ const Navbar = () => {
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div className="md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3">
-          <Link
-            to="/search"
-            onClick={() => setMobileMenuOpen(false)}
-            className="flex items-center gap-2 p-2 rounded-lg text-slate-700 font-medium hover:bg-slate-50"
-          >
-            <Search className="w-5 h-5 text-blue-600" />
-            Explore Services & Map
-          </Link>
+          {isAuthenticated && (
+            <Link
+              to="/search"
+              onClick={() => setMobileMenuOpen(false)}
+              className="flex items-center gap-2 p-2 rounded-lg text-slate-700 font-medium hover:bg-slate-50"
+            >
+              <Search className="w-5 h-5 text-blue-600" />
+              Explore Services & Map
+            </Link>
+          )}
 
           {isAuthenticated ? (
             <>
