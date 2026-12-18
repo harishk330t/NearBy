@@ -17,9 +17,13 @@ const app = express();
 app.use(express.json());
 
 // Enable CORS
+const allowedOrigins = process.env.CORS_ORIGIN 
+  ? process.env.CORS_ORIGIN.split(',') 
+  : '*';
+
 app.use(
   cors({
-    origin: '*', // Allow frontend dev server
+    origin: allowedOrigins,
     methods: ['GET', 'POST', 'PUT', 'DELETE'],
     allowedHeaders: ['Content-Type', 'Authorization'],
   })

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nearby - The Ultimate Service Marketplace</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            900: '#0c4a6e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+        .animated-bg {
+            background: linear-gradient(-45deg, #0ea5e9, #3b82f6, #8b5cf6, #ec4899);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-slate-800 animated-bg min-h-screen flex flex-col justify-between selection:bg-brand-500 selection:text-white">
+
+    <nav class="p-6">
+        <div class="max-w-7xl mx-auto flex justify-between items-center glass-card rounded-2xl px-6 py-4 shadow-sm">
+            <div class="flex items-center gap-2 text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-brand-600 to-indigo-600">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-brand-600"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                Nearby
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-1 flex flex-col items-center justify-center px-4 py-12 text-center w-full max-w-7xl mx-auto">
+        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mb-6 text-white drop-shadow-md">
+            Your Local Services, <br/>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-yellow-100">Elevated.</span>
+        </h1>
+        <p class="text-lg md:text-xl text-white/90 max-w-2xl mb-12 font-medium drop-shadow-sm">
+            Connect with top-rated local professionals instantly.
+        </p>
+
+        <div id="portals" class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-5xl mt-4">
+            
+            <!-- User Card -->
+            <a href="http://cheerful-starburst-12931f.netlify.app/login" target="_blank" rel="noopener noreferrer" class="group relative flex flex-col items-center p-8 rounded-3xl glass-card transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-brand-500/20 border-t border-l border-white/60">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center text-white mb-6 shadow-lg group-hover:floating">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-3 text-slate-800">User Portal</h3>
+                <div class="w-full py-3 bg-blue-50 text-blue-600 rounded-xl font-semibold text-sm group-hover:bg-blue-600 group-hover:text-white transition-colors duration-300">
+                    Access Portal &rarr;
+                </div>
+            </a>
+
+            <!-- Provider Card -->
+            <a href="http://stellar-tiramisu-3045bb.netlify.app/login" target="_blank" rel="noopener noreferrer" class="group relative flex flex-col items-center p-8 rounded-3xl glass-card transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-emerald-500/20 border-t border-l border-white/60">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-emerald-400 to-emerald-600 flex items-center justify-center text-white mb-6 shadow-lg group-hover:floating">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-3 text-slate-800">Provider Portal</h3>
+                <div class="w-full py-3 bg-emerald-50 text-emerald-600 rounded-xl font-semibold text-sm group-hover:bg-emerald-600 group-hover:text-white transition-colors duration-300">
+                    Access Portal &rarr;
+                </div>
+            </a>
+
+            <!-- Admin Card -->
+            <a href="http://magical-profiterole-c07f48.netlify.app/login" target="_blank" rel="noopener noreferrer" class="group relative flex flex-col items-center p-8 rounded-3xl glass-card transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/20 border-t border-l border-white/60">
+                <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center text-white mb-6 shadow-lg group-hover:floating">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                </div>
+                <h3 class="text-2xl font-bold mb-3 text-slate-800">Admin Portal</h3>
+                <div class="w-full py-3 bg-purple-50 text-purple-600 rounded-xl font-semibold text-sm group-hover:bg-purple-600 group-hover:text-white transition-colors duration-300">
+                    Secure Access &rarr;
+                </div>
+            </a>
+
+        </div>
+    </main>
+
+    <footer class="py-6 text-center text-white/80 text-sm font-medium">
+        &copy; 2026 Nearby Platform. All rights reserved.
+    </footer>
+
+</body>
+</html>
